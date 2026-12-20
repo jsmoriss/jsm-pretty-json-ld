@@ -47,7 +47,7 @@ if ( ! class_exists( 'JsmPrettyJsonLd' ) ) {
 			require_once $plugin_dir . 'lib/filters.php';	// Self instantiates.
 		}
 
-		public static function &get_instance() {
+		public static function get_instance() {
 
 			if ( null === self::$instance ) {
 

@@ -30,7 +30,7 @@ if ( ! class_exists( 'JsmPrettyJsonLdFilters' ) ) {
 			add_action( 'template_redirect', array( __CLASS__, 'output_buffer_start' ), PHP_INT_MIN );
 		}
 
-		public static function &get_instance() {
+		public static function get_instance() {
 
 			if ( null === self::$instance ) {
 
